@@ -1,1 +1,1 @@
-https://production.d6ahtf4chqjr8.amplifyapp.com/#/
+https://production.ddojm9g69pw74.amplifyapp.com/#/
